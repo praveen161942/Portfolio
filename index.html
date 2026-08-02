@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Praveen P - Full Stack Java Developer, Spring Boot Specialist, and AI/Computer Vision Researcher Portfolio. 2026 CSE Graduate proficient in REST APIs, React, and Software Engineering.">
+    <meta name="author" content="Praveen P">
+    <meta name="keywords" content="Praveen P, Full Stack Java Developer, Spring Boot, React.js, MySQL, REST API, Portfolio, Software Engineer, Computer Science">
+    <title>Praveen P | Full Stack Java Developer & AI Researcher</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Dynamic Interactive Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+    
+    <!-- Ambient Light Glow Orbs -->
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar-container">
+        <nav class="navbar">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-code">&lt;/&gt;</span> Praveen<span class="logo-highlight">.dev</span>
+            </a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#hero" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#certifications" class="nav-link">Certificates</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary btn-sm btn-glow">
+                    <i class="fa-solid fa-paper-plane"></i> Hire Me
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content Container -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section id="hero" class="section-block hero-section">
+            <div class="container hero-wrapper">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="pulse-dot"></span> Open for Full Stack Java & AI Roles
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="text-gradient">Praveen P</span>
+                    </h1>
+                    
+                    <h2 class="hero-subtitle">
+                        I build <span class="typing-text" id="typing-text">Full Stack Java Systems</span>
+                    </h2>
+                    
+                    <p class="hero-bio">
+                        2026 Computer Science Engineering graduate & NPTEL-certified Java programmer. Specialized in scalable <strong>Spring Boot REST APIs</strong>, modular OOP architecture, and cutting-edge <strong>AI / Computer Vision research</strong>.
+                    </p>
+
+                    <div class="hero-ctas">
+                        <a href="#projects" class="btn btn-primary btn-glow">
+                            <i class="fa-solid fa-code"></i> Explore Projects
+                        </a>
+                        <a href="mailto:praveen161942@gmail.com" class="btn btn-secondary">
+                            <i class="fa-solid fa-envelope"></i> Contact Me
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="https://github.com/praveen161942" target="_blank" rel="noopener" class="social-link" title="GitHub Profile">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/praveen-p-a309a3257" target="_blank" rel="noopener" class="social-link" title="LinkedIn Profile">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:praveen161942@gmail.com" class="social-link" title="Send Email">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                        <a href="tel:+916374383590" class="social-link" title="Call Phone">
+                            <i class="fa-solid fa-phone"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-avatar-container">
+                    <div class="avatar-wrapper">
+                        <div class="avatar-glow"></div>
+                        <img src="images/profile.jpg" alt="Praveen P Photo" class="avatar-img" id="profile-img">
+                        
+                        <div class="avatar-floating-card card-top-right">
+                            <div class="floating-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div class="floating-text">
+                                <span>2026 Batch CSE</span>
+                                <strong>CGPA 8.09</strong>
+                            </div>
+                        </div>
+
+                        <div class="avatar-floating-card card-bottom-left">
+                            <div class="floating-icon"><i class="fa-solid fa-award"></i></div>
+                            <div class="floating-text">
+                                <span>Research Papers</span>
+                                <strong>2 Int'l Conferences</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-block">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle"><i class="fa-solid fa-user-gear"></i> Get To Know Me</span>
+                    <h2 class="section-title">About <span class="text-gradient">Praveen</span></h2>
+                    <p class="section-description">Combining solid backend engineering with computer vision research & clean code architecture.</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text-card glass-card">
+                        <h3 style="font-family: var(--font-heading); font-size: 1.5rem; color: var(--accent-cyan); margin-bottom: 16px;">
+                            <i class="fa-solid fa-terminal"></i> Software Engineering & Backend Specialist
+                        </h3>
+                        <p>
+                            I am a <strong>Computer Science Engineering graduate (2026 Batch)</strong> from K Ramakrishnan College of Technology, Trichy (Anna University). I specialize in <strong>Core Java, Spring Boot, REST APIs, and MySQL</strong> database design.
+                        </p>
+                        <p>
+                            Having completed hands-on full-stack development at <strong>Pere Technologies</strong>, I apply SOLID design principles, MVC architecture, and object-oriented patterns to craft scalable enterprise services.
+                        </p>
+                        <p>
+                            Beyond backend software engineering, I am an active researcher with two international conference presentations covering <strong>AI Deep Learning (YOLOv8)</strong> for media intelligence and <strong>Gesture-controlled HCI systems</strong> achieving 25-30 FPS low-latency processing.
+                        </p>
+                        
+                        <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px;">
+                            <span class="tech-badge"><i class="fa-solid fa-check"></i> Clean Architecture</span>
+                            <span class="tech-badge"><i class="fa-solid fa-check"></i> SOLID Principles</span>
+                            <span class="tech-badge"><i class="fa-solid fa-check"></i> Agile SDLC</span>
+                            <span class="tech-badge"><i class="fa-solid fa-check"></i> JPA / Hibernate</span>
+                        </div>
+                    </div>
+
+                    <div class="about-highlights">
+                        <div class="highlight-box glass-card">
+                            <div class="highlight-number">8.09</div>
+                            <div class="highlight-label">B.E. CSE CGPA (No Backlogs)</div>
+                        </div>
+                        <div class="highlight-box glass-card">
+                            <div class="highlight-number">NPTEL</div>
+                            <div class="highlight-label">Certified Java Programmer</div>
+                        </div>
+                        <div class="highlight-box glass-card">
+                            <div class="highlight-number">2+</div>
+                            <div class="highlight-label">Conference Papers Published</div>
+                        </div>
+                        <div class="highlight-box glass-card">
+                            <div class="highlight-number">4+</div>
+                            <div class="highlight-label">Production & Research Projects</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section-block">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle"><i class="fa-solid fa-layer-group"></i> Technical Competencies</span>
+                    <h2 class="section-title">Skills & <span class="text-gradient">Technologies</span></h2>
+                    <p class="section-description">Comprehensive stack across backend Java services, frontend UI, database schemas, and AI research tools.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Backend Skills -->
+                    <div class="skill-category-card glass-card">
+                        <div class="skill-category-header">
+                            <div class="skill-icon-wrapper"><i class="fa-brands fa-java"></i></div>
+                            <h3 class="skill-category-title">Backend & Core Java</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <div class="skill-pill"><i class="fa-brands fa-java"></i> Core Java</div>
+                            <div class="skill-pill"><i class="fa-solid fa-cubes"></i> OOP Principles</div>
+                            <div class="skill-pill"><i class="fa-solid fa-leaf"></i> Spring Boot</div>
+                            <div class="skill-pill"><i class="fa-solid fa-network-wired"></i> RESTful APIs</div>
+                            <div class="skill-pill"><i class="fa-solid fa-gears"></i> Collections & Multithreading</div>
+                            <div class="skill-pill"><i class="fa-solid fa-shield-halved"></i> Exception Handling</div>
+                            <div class="skill-pill"><i class="fa-solid fa-diagram-project"></i> SOLID Architecture</div>
+                        </div>
+                    </div>
+
+                    <!-- Frontend Skills -->
+                    <div class="skill-category-card glass-card">
+                        <div class="skill-category-header">
+                            <div class="skill-icon-wrapper"><i class="fa-brands fa-react"></i></div>
+                            <h3 class="skill-category-title">Frontend Development</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <div class="skill-pill"><i class="fa-brands fa-html5"></i> HTML5</div>
+                            <div class="skill-pill"><i class="fa-brands fa-css3-alt"></i> CSS3</div>
+                            <div class="skill-pill"><i class="fa-brands fa-js"></i> JavaScript (ES6+)</div>
+                            <div class="skill-pill"><i class="fa-brands fa-react"></i> React.js</div>
+                            <div class="skill-pill"><i class="fa-solid fa-mobile-screen"></i> Responsive Layouts</div>
+                            <div class="skill-pill"><i class="fa-solid fa-wand-magic-sparkles"></i> Glassmorphism UI</div>
+                        </div>
+                    </div>
+
+                    <!-- Database Skills -->
+                    <div class="skill-category-card glass-card">
+                        <div class="skill-category-header">
+                            <div class="skill-icon-wrapper"><i class="fa-solid fa-database"></i></div>
+                            <h3 class="skill-category-title">Database & ORM</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <div class="skill-pill"><i class="fa-solid fa-database"></i> MySQL</div>
+                            <div class="skill-pill"><i class="fa-solid fa-table"></i> Schema Design & SQL Queries</div>
+                            <div class="skill-pill"><i class="fa-solid fa-arrows-rotate"></i> CRUD Operations</div>
+                            <div class="skill-pill"><i class="fa-solid fa-link"></i> JPA / Hibernate (Basics)</div>
+                            <div class="skill-pill"><i class="fa-solid fa-server"></i> DBMS Concepts</div>
+                        </div>
+                    </div>
+
+                    <!-- Tools, Cloud & AI -->
+                    <div class="skill-category-card glass-card">
+                        <div class="skill-category-header">
+                            <div class="skill-icon-wrapper"><i class="fa-solid fa-cloud"></i></div>
+                            <h3 class="skill-category-title">Cloud, Tools & AI</h3>
+                        </div>
+                        <div class="skill-pills">
+                            <div class="skill-pill"><i class="fa-solid fa-terminal"></i> Prompt Engineering</div>
+                            <div class="skill-pill"><i class="fa-brands fa-git-alt"></i> Git & GitHub</div>
+                            <div class="skill-pill"><i class="fa-brands fa-microsoft"></i> Azure Fundamentals (AZ-900)</div>
+                            <div class="skill-pill"><i class="fa-solid fa-chart-pie"></i> Power BI Dashboards</div>
+                            <div class="skill-pill"><i class="fa-brands fa-python"></i> Python</div>
+                            <div class="skill-pill"><i class="fa-solid fa-eye"></i> OpenCV & MediaPipe</div>
+                            <div class="skill-pill"><i class="fa-solid fa-brain"></i> YOLOv8 Deep Learning</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Conference Papers Section -->
+        <section id="experience" class="section-block">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle"><i class="fa-solid fa-briefcase"></i> Career Journey</span>
+                    <h2 class="section-title">Experience & <span class="text-gradient">Research</span></h2>
+                    <p class="section-description">Industry internships, backend engineering achievements, and international conference research paper presentations.</p>
+                </div>
+
+                <div class="timeline-tabs">
+                    <button class="tab-btn active" data-timeline-tab="all">All Journey</button>
+                    <button class="tab-btn" data-timeline-tab="work">Industry Internships</button>
+                    <button class="tab-btn" data-timeline-tab="research">Conference Presentations</button>
+                </div>
+
+                <div class="timeline">
+                    <!-- Work Experience 1 -->
+                    <div class="timeline-item" data-category="work">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass-card">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="timeline-role">Full Stack Java Developer Intern</h3>
+                                    <span class="timeline-company"><i class="fa-solid fa-building"></i> Pere Technologies</span>
+                                </div>
+                                <span class="timeline-date"><i class="fa-regular fa-calendar-check"></i> 2026</span>
+                            </div>
+                            <div class="timeline-body">
+                                <ul>
+                                    <li>Developed Spring Boot REST APIs with structured endpoint design, applying OOP principles, SOLID design patterns, and MVC architecture for scalable backend services.</li>
+                                    <li>Built full-stack application features by integrating React/HTML frontend interfaces with Spring Boot REST APIs across SDLC stages.</li>
+                                    <li>Designed MySQL database schemas, wrote optimized SQL queries, and implemented CRUD operations using JPA/Hibernate in an Agile environment.</li>
+                                    <li>Participated in code reviews and software testing cycles, maintaining clean and testable code adhering to professional quality standards.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Research Presentation 1 -->
+                    <div class="timeline-item" data-category="research">
+                        <div class="timeline-dot" style="border-color: var(--accent-indigo); box-shadow: 0 0 10px var(--accent-indigo);"></div>
+                        <div class="timeline-card glass-card">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="timeline-role">Research Paper Presenter — Media Intelligence</h3>
+                                    <span class="timeline-company" style="color: var(--accent-indigo);"><i class="fa-solid fa-graduation-cap"></i> Bannari Amman Institute of Technology</span>
+                                </div>
+                                <span class="timeline-date"><i class="fa-regular fa-calendar-check"></i> 2026</span>
+                            </div>
+                            <div class="timeline-body">
+                                <p style="color: var(--text-secondary); margin-bottom: 10px; font-weight: 500;">
+                                    <strong>Paper Title:</strong> "Media Intelligence for Recognition of Real and Rendered Content"
+                                </p>
+                                <ul>
+                                    <li>Presented research paper covering AI-based real-time detection of AI-generated vs authentic media using deep learning and computer vision.</li>
+                                    <li>Engineered an automated screen monitoring low-latency pipeline with modular Java-styled service layer patterns.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Research Presentation 2 -->
+                    <div class="timeline-item" data-category="research">
+                        <div class="timeline-dot" style="border-color: var(--accent-indigo); box-shadow: 0 0 10px var(--accent-indigo);"></div>
+                        <div class="timeline-card glass-card">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="timeline-role">Research Paper Presenter — Virtual HCI System</h3>
+                                    <span class="timeline-company" style="color: var(--accent-indigo);"><i class="fa-solid fa-graduation-cap"></i> Dhanalakshmi Srinivasan College</span>
+                                </div>
+                                <span class="timeline-date"><i class="fa-regular fa-calendar-check"></i> 2025</span>
+                            </div>
+                            <div class="timeline-body">
+                                <p style="color: var(--text-secondary); margin-bottom: 10px; font-weight: 500;">
+                                    <strong>Paper Title:</strong> "Virtual Interaction System with Automation"
+                                </p>
+                                <ul>
+                                    <li>Presented research paper covering a real-time gesture-controlled Human-Computer Interaction system.</li>
+                                    <li>Achieved 25–30 FPS real-time processing with low-latency event-driven automation for OS-level control.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Work Experience 2 -->
+                    <div class="timeline-item" data-category="work">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass-card">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="timeline-role">Industrial Intern</h3>
+                                    <span class="timeline-company"><i class="fa-solid fa-building-flag"></i> High Energy Projectile Factory (HEPF)</span>
+                                </div>
+                                <span class="timeline-date"><i class="fa-regular fa-calendar-check"></i> June 2023</span>
+                            </div>
+                            <div class="timeline-body">
+                                <ul>
+                                    <li>Completed a structured industrial internship gaining exposure to large-scale systematic operations and manufacturing processes.</li>
+                                    <li>Observed government manufacturing environment standards, process adherence, and professional discipline protocols.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section-block">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle"><i class="fa-solid fa-laptop-code"></i> Portfolio Showcase</span>
+                    <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+                    <p class="section-description">Backend services, expense settlement platforms, AI computer vision systems, and OS automation integrations.</p>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="java">Java & Spring Boot</button>
+                    <button class="filter-btn" data-filter="ai">AI & Vision</button>
+                    <button class="filter-btn" data-filter="automation">Automation & Integration</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <!-- Project 1: SettleSmart -->
+                    <div class="project-card glass-card" data-project-category="java" data-project-id="settlesmart">
+                        <div class="project-banner">
+                            <div class="banner-pattern"></div>
+                            <i class="fa-solid fa-wallet project-banner-icon"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">SettleSmart – Expense Sharing Platform</h3>
+                            <p class="project-desc">
+                                Splitwise-inspired expense management backend enabling group expense tracking, custom/equal splitting algorithms, and automated debt minimization engine.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tech-badge"><i class="fa-brands fa-java"></i> Java</span>
+                                <span class="tech-badge"><i class="fa-solid fa-leaf"></i> Spring Boot</span>
+                                <span class="tech-badge"><i class="fa-solid fa-database"></i> JPA/Hibernate</span>
+                                <span class="tech-badge"><i class="fa-solid fa-code"></i> REST APIs</span>
+                            </div>
+                            <div class="project-footer">
+                                <span class="project-link-btn" onclick="openProjectModal('settlesmart')">
+                                    View Architecture & Details <i class="fa-solid fa-arrow-right"></i>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Media Intelligence -->
+                    <div class="project-card glass-card" data-project-category="ai" data-project-id="media-intelligence">
+                        <div class="project-banner" style="background: linear-gradient(135deg, rgba(99, 102, 241, 0.3) 0%, rgba(6, 182, 212, 0.3) 100%);">
+                            <div class="banner-pattern"></div>
+                            <i class="fa-solid fa-shield-cat project-banner-icon" style="color: var(--accent-indigo);"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Media Intelligence: Real vs Rendered Content</h3>
+                            <p class="project-desc">
+                                Real-time object detection and classification system powered by YOLOv8 deep learning to identify AI-generated media from authentic content.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tech-badge"><i class="fa-brands fa-python"></i> Python</span>
+                                <span class="tech-badge"><i class="fa-solid fa-eye"></i> OpenCV</span>
+                                <span class="tech-badge"><i class="fa-solid fa-brain"></i> YOLOv8</span>
+                                <span class="tech-badge"><i class="fa-solid fa-award"></i> Published Paper</span>
+                            </div>
+                            <div class="project-footer">
+                                <span class="project-link-btn" onclick="openProjectModal('media-intelligence')">
+                                    View Research & Metrics <i class="fa-solid fa-arrow-right"></i>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Virtual Interaction System -->
+                    <div class="project-card glass-card" data-project-category="ai" data-project-id="virtual-hci">
+                        <div class="project-banner" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.3) 0%, rgba(6, 182, 212, 0.3) 100%);">
+                            <div class="banner-pattern"></div>
+                            <i class="fa-solid fa-hand-pointer project-banner-icon" style="color: var(--accent-emerald);"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Virtual Interaction System with Automation</h3>
+                            <p class="project-desc">
+                                Real-time event-driven HCI system delivering 25–30 FPS low-latency gesture recognition and OS control automation. Presented at national conference level.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tech-badge"><i class="fa-brands fa-python"></i> Python</span>
+                                <span class="tech-badge"><i class="fa-solid fa-hand"></i> MediaPipe</span>
+                                <span class="tech-badge"><i class="fa-solid fa-gears"></i> PyAutoGUI</span>
+                                <span class="tech-badge"><i class="fa-solid fa-bolt"></i> 25-30 FPS</span>
+                            </div>
+                            <div class="project-footer">
+                                <span class="project-link-btn" onclick="openProjectModal('virtual-hci')">
+                                    View System Specs <i class="fa-solid fa-arrow-right"></i>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Speech Recognition MS Office -->
+                    <div class="project-card glass-card" data-project-category="automation" data-project-id="speech-office">
+                        <div class="project-banner" style="background: linear-gradient(135deg, rgba(236, 72, 153, 0.3) 0%, rgba(99, 102, 241, 0.3) 100%);">
+                            <div class="banner-pattern"></div>
+                            <i class="fa-solid fa-microphone-lines project-banner-icon" style="color: #ec4899;"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Speech Recognition for MS Office Applications</h3>
+                            <p class="project-desc">
+                                OS-level API integration system using modular, maintainable code — analogous to Java service layers integrating with external APIs for desktop automation.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tech-badge"><i class="fa-brands fa-python"></i> Python</span>
+                                <span class="tech-badge"><i class="fa-solid fa-desktop"></i> PyWin32</span>
+                                <span class="tech-badge"><i class="fa-solid fa-microphone"></i> SpeechRecognition</span>
+                                <span class="tech-badge"><i class="fa-solid fa-file-word"></i> MS Office API</span>
+                            </div>
+                            <div class="project-footer">
+                                <span class="project-link-btn" onclick="openProjectModal('speech-office')">
+                                    View Integration Details <i class="fa-solid fa-arrow-right"></i>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="section-block">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle"><i class="fa-solid fa-certificate"></i> Validated Learning</span>
+                    <h2 class="section-title">Certifications & <span class="text-gradient">Credentials</span></h2>
+                    <p class="section-description">Verified industry certifications from NPTEL, Microsoft Azure, and analytics platforms. Click "View Certificate" to open any credential in a new tab.</p>
+                </div>
+
+                <div class="certs-grid">
+                    <!-- Cert 1: NPTEL Java -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-badge-icon" style="color: var(--accent-cyan); background: rgba(6, 182, 212, 0.12); border-color: rgba(6, 182, 212, 0.3);">
+                            <i class="fa-brands fa-java"></i>
+                        </div>
+                        <h3 class="cert-title">Programming in Java</h3>
+                        <span class="cert-issuer">NPTEL Certified (IIT Kharagpur)</span>
+                        <span class="cert-date" style="margin-bottom: 24px;"><i class="fa-regular fa-calendar"></i> Jan – Apr 2024</span>
+                        
+                        <a href="certificates/nptel-java.pdf" target="_blank" rel="noopener" class="btn btn-primary btn-sm btn-glow" style="width: 100%; text-decoration: none;">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate
+                        </a>
+                    </div>
+
+                    <!-- Cert 2: Microsoft Azure -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-badge-icon" style="color: #0078d4; background: rgba(0, 120, 212, 0.12); border-color: rgba(0, 120, 212, 0.3);">
+                            <i class="fa-brands fa-microsoft"></i>
+                        </div>
+                        <h3 class="cert-title">Azure Fundamentals (AZ-900)</h3>
+                        <span class="cert-issuer">Microsoft Certified</span>
+                        <span class="cert-date" style="margin-bottom: 24px;"><i class="fa-regular fa-calendar"></i> Issued: Aug 29, 2024</span>
+                        
+                        <a href="certificates/azure-fundamentals.pdf" target="_blank" rel="noopener" class="btn btn-primary btn-sm btn-glow" style="width: 100%; text-decoration: none;">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate
+                        </a>
+                    </div>
+
+                    <!-- Cert 3: NPTEL Cyber Security -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-badge-icon" style="color: var(--accent-emerald); background: rgba(16, 185, 129, 0.12); border-color: rgba(16, 185, 129, 0.3);">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3 class="cert-title">Cyber Security and Privacy</h3>
+                        <span class="cert-issuer">NPTEL Elite Certified (IIT Madras)</span>
+                        <span class="cert-date" style="margin-bottom: 24px;"><i class="fa-regular fa-calendar"></i> Jul – Oct 2023</span>
+                        
+                        <a href="certificates/nptel-cybersecurity.jpg" target="_blank" rel="noopener" class="btn btn-primary btn-sm btn-glow" style="width: 100%; text-decoration: none;">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate
+                        </a>
+                    </div>
+
+                    <!-- Cert 4: Power BI -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-badge-icon" style="color: #f2c811; background: rgba(242, 200, 17, 0.12); border-color: rgba(242, 200, 17, 0.3);">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <h3 class="cert-title">AI Dashboards using Power BI</h3>
+                        <span class="cert-issuer">Skill Nation</span>
+                        <span class="cert-date" style="margin-bottom: 24px;"><i class="fa-regular fa-calendar"></i> May 2025</span>
+                        
+                        <a href="certificates/skillnation-powerbi.jpg" target="_blank" rel="noopener" class="btn btn-primary btn-sm btn-glow" style="width: 100%; text-decoration: none;">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-block">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle"><i class="fa-solid fa-comments"></i> Get In Touch</span>
+                    <h2 class="section-title">Let's Connect & <span class="text-gradient">Collaborate</span></h2>
+                    <p class="section-description">Have a project, job opportunity, or research collaboration in mind? Reach out anytime!</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Information -->
+                    <div class="contact-info-card glass-card">
+                        <h3 style="font-family: var(--font-heading); font-size: 1.4rem; color: var(--accent-cyan); margin-bottom: 8px;">
+                            Contact Information
+                        </h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">
+                            Feel free to email me, call directly, or connect on LinkedIn and GitHub.
+                        </p>
+
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-text">
+                                <span>Email Address</span>
+                                <a href="mailto:praveen161942@gmail.com">praveen161942@gmail.com</a>
+                                <button class="btn btn-secondary btn-sm" onclick="copyToClipboard('praveen161942@gmail.com', 'Email address copied!')" style="margin-left: 8px; padding: 2px 8px; font-size: 0.75rem;">
+                                    <i class="fa-solid fa-copy"></i> Copy
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-text">
+                                <span>Phone Number</span>
+                                <a href="tel:+916374383590">+91 6374383590</a>
+                                <button class="btn btn-secondary btn-sm" onclick="copyToClipboard('+916374383590', 'Phone number copied!')" style="margin-left: 8px; padding: 2px 8px; font-size: 0.75rem;">
+                                    <i class="fa-solid fa-copy"></i> Copy
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="contact-text">
+                                <span>Location</span>
+                                <p>Tiruchirappalli, Tamil Nadu, India</p>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 10px;">
+                            <span style="font-size: 0.85rem; color: var(--text-muted); display: block; margin-bottom: 12px;">Social Profiles</span>
+                            <div style="display: flex; gap: 12px;">
+                                <a href="https://github.com/praveen161942" target="_blank" rel="noopener" class="social-link" title="GitHub">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="https://linkedin.com/in/praveen-p-a309a3257" target="_blank" rel="noopener" class="social-link" title="LinkedIn">
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-card glass-card">
+                        <h3 style="font-family: var(--font-heading); font-size: 1.4rem; color: var(--text-primary); margin-bottom: 20px;">
+                            Send Me a Message
+                        </h3>
+                        <form id="contact-form" onsubmit="handleFormSubmit(event)">
+                            <div class="form-group">
+                                <label for="form-name" class="form-label">Your Name</label>
+                                <input type="text" id="form-name" class="form-input" placeholder="e.g. John Doe" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-email" class="form-label">Your Email</label>
+                                <input type="email" id="form-email" class="form-input" placeholder="e.g. john@example.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-subject" class="form-label">Subject</label>
+                                <input type="text" id="form-subject" class="form-input" placeholder="e.g. Full Stack Developer Opportunity" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-message" class="form-label">Message</label>
+                                <textarea id="form-message" class="form-textarea" placeholder="Write your message here..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-glow" style="width: 100%;">
+                                <i class="fa-solid fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#hero" class="footer-logo">&lt;/&gt; Praveen P</a>
+                <p>Full Stack Java Developer & AI/Computer Vision Researcher</p>
+            </div>
+            
+            <div class="footer-socials">
+                <a href="https://github.com/praveen161942" target="_blank" rel="noopener" class="social-icon" title="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/praveen-p-a309a3257" target="_blank" rel="noopener" class="social-icon" title="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="mailto:praveen161942@gmail.com" class="social-icon" title="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+                <a href="tel:+916374383590" class="social-icon" title="Phone">
+                    <i class="fa-solid fa-phone"></i>
+                </a>
+            </div>
+            
+            <div class="footer-copyright">
+                <p>&copy; <span id="current-year">2026</span> Praveen P. Crafted with passion & clean code.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Project Modal -->
+    <div id="project-modal" class="modal" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content glass-card">
+            <button class="modal-close" id="modal-close-btn" aria-label="Close modal">&times;</button>
+            <div id="modal-body">
+                <!-- Modal dynamic details populated via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Floating Scroll-To-Top Button -->
+    <button id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- App JavaScript File -->
+    <script src="app.js"></script>
+</body>
+</html>

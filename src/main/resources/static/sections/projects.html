@@ -1,0 +1,118 @@
+<div class="container">
+    <div class="section-header">
+        <span class="section-subtitle"><i class="fa-solid fa-laptop-code"></i> Portfolio Showcase</span>
+        <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+        <p class="section-description">Backend services, expense settlement platforms, AI computer vision systems, and OS automation integrations.</p>
+    </div>
+
+    <!-- Category Filters -->
+    <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="java">Java & Spring Boot</button>
+        <button class="filter-btn" data-filter="ai">AI & Vision</button>
+        <button class="filter-btn" data-filter="automation">Automation & Integration</button>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="projects-grid">
+        <!-- Project 1: SettleSmart -->
+        <div class="project-card glass-card" data-project-category="java" data-project-id="settlesmart">
+            <div class="project-banner">
+                <div class="banner-pattern"></div>
+                <i class="fa-solid fa-wallet project-banner-icon"></i>
+            </div>
+            <div class="project-content">
+                <h3 class="project-title">SettleSmart – Expense Sharing Platform</h3>
+                <p class="project-desc">
+                    Splitwise-inspired expense management backend enabling group expense tracking, custom/equal splitting algorithms, and automated debt minimization engine.
+                </p>
+                <div class="project-tags">
+                    <span class="tech-badge"><i class="fa-brands fa-java"></i> Java</span>
+                    <span class="tech-badge"><i class="fa-solid fa-leaf"></i> Spring Boot</span>
+                    <span class="tech-badge"><i class="fa-solid fa-database"></i> JPA/Hibernate</span>
+                    <span class="tech-badge"><i class="fa-solid fa-code"></i> REST APIs</span>
+                </div>
+                <div class="project-footer">
+                    <span class="project-link-btn" onclick="openProjectModal('settlesmart')">
+                        View Architecture & Details <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 2: Media Intelligence -->
+        <div class="project-card glass-card" data-project-category="ai" data-project-id="media-intelligence">
+            <div class="project-banner" style="background: linear-gradient(135deg, rgba(99, 102, 241, 0.3) 0%, rgba(6, 182, 212, 0.3) 100%);">
+                <div class="banner-pattern"></div>
+                <i class="fa-solid fa-shield-cat project-banner-icon" style="color: var(--accent-indigo);"></i>
+            </div>
+            <div class="project-content">
+                <h3 class="project-title">Media Intelligence: Real vs Rendered Content</h3>
+                <p class="project-desc">
+                    Real-time object detection and classification system powered by YOLOv8 deep learning to identify AI-generated media from authentic content.
+                </p>
+                <div class="project-tags">
+                    <span class="tech-badge"><i class="fa-brands fa-python"></i> Python</span>
+                    <span class="tech-badge"><i class="fa-solid fa-eye"></i> OpenCV</span>
+                    <span class="tech-badge"><i class="fa-solid fa-brain"></i> YOLOv8</span>
+                    <span class="tech-badge"><i class="fa-solid fa-award"></i> Published Paper</span>
+                </div>
+                <div class="project-footer">
+                    <span class="project-link-btn" onclick="openProjectModal('media-intelligence')">
+                        View Research & Metrics <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 3: Virtual Interaction System -->
+        <div class="project-card glass-card" data-project-category="ai" data-project-id="virtual-hci">
+            <div class="project-banner" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.3) 0%, rgba(6, 182, 212, 0.3) 100%);">
+                <div class="banner-pattern"></div>
+                <i class="fa-solid fa-hand-pointer project-banner-icon" style="color: var(--accent-emerald);"></i>
+            </div>
+            <div class="project-content">
+                <h3 class="project-title">Virtual Interaction System with Automation</h3>
+                <p class="project-desc">
+                    Real-time event-driven HCI system delivering 25–30 FPS low-latency gesture recognition and OS control automation. Presented at national conference level.
+                </p>
+                <div class="project-tags">
+                    <span class="tech-badge"><i class="fa-brands fa-python"></i> Python</span>
+                    <span class="tech-badge"><i class="fa-solid fa-hand"></i> MediaPipe</span>
+                    <span class="tech-badge"><i class="fa-solid fa-gears"></i> PyAutoGUI</span>
+                    <span class="tech-badge"><i class="fa-solid fa-bolt"></i> 25-30 FPS</span>
+                </div>
+                <div class="project-footer">
+                    <span class="project-link-btn" onclick="openProjectModal('virtual-hci')">
+                        View System Specs <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 4: Speech Recognition MS Office -->
+        <div class="project-card glass-card" data-project-category="automation" data-project-id="speech-office">
+            <div class="project-banner" style="background: linear-gradient(135deg, rgba(236, 72, 153, 0.3) 0%, rgba(99, 102, 241, 0.3) 100%);">
+                <div class="banner-pattern"></div>
+                <i class="fa-solid fa-microphone-lines project-banner-icon" style="color: #ec4899;"></i>
+            </div>
+            <div class="project-content">
+                <h3 class="project-title">Speech Recognition for MS Office Applications</h3>
+                <p class="project-desc">
+                    OS-level API integration system using modular, maintainable code — analogous to Java service layers integrating with external APIs for desktop automation.
+                </p>
+                <div class="project-tags">
+                    <span class="tech-badge"><i class="fa-brands fa-python"></i> Python</span>
+                    <span class="tech-badge"><i class="fa-solid fa-desktop"></i> PyWin32</span>
+                    <span class="tech-badge"><i class="fa-solid fa-microphone"></i> SpeechRecognition</span>
+                    <span class="tech-badge"><i class="fa-solid fa-file-word"></i> MS Office API</span>
+                </div>
+                <div class="project-footer">
+                    <span class="project-link-btn" onclick="openProjectModal('speech-office')">
+                        View Integration Details <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

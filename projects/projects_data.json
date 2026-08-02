@@ -1,0 +1,63 @@
+{
+  "settlesmart": {
+    "title": "SettleSmart – Smart Expense Sharing Platform",
+    "category": "Java & Spring Boot Backend",
+    "subtitle": "Splitwise-Inspired Expense Sharing & Automated Debt Settlement Platform",
+    "stack": ["Java", "Spring Boot", "Spring Data JPA", "Hibernate", "H2 Database", "RESTful APIs", "OOP Architecture"],
+    "overview": "SettleSmart is a robust financial backend service engineered using Core Java and Spring Boot. It simplifies group expense tracking, equal and custom expense splitting, and minimizes total transactions through a debt settlement optimization algorithm.",
+    "keyFeatures": [
+      "Group & Member Management APIs with structured endpoint design adhering to MVC architecture.",
+      "Custom Splitting Algorithms using Java BigDecimal to guarantee zero floating-point precision errors.",
+      "Optimized Settlement Engine using graph/greedy reduction algorithms to minimize net transactions between members.",
+      "Clean Layered Architecture separating Controller, Service, Repository, and DTO layers following SOLID principles.",
+      "RESTful Endpoint Design with comprehensive error handling and status responses."
+    ],
+    "githubLink": "https://github.com/praveen161942/Springboot-Expense-Splitter",
+    "demoLink": "https://github.com/praveen161942/Springboot-Expense-Splitter"
+  },
+  "media-intelligence": {
+    "title": "Media Intelligence: Real vs Rendered Content Recognition",
+    "category": "AI & Computer Vision",
+    "subtitle": "AI-Powered Real-Time Detection of AI-Generated vs Authentic Media",
+    "stack": ["Python", "OpenCV", "YOLOv8", "Deep Learning", "Computer Vision", "OOP Service Layer"],
+    "overview": "Published and presented at Bannari Amman Institute of Technology (2026). Developed a real-time object detection and classification system utilizing YOLOv8 and deep learning to identify AI-generated rendered media versus authentic digital media.",
+    "keyFeatures": [
+      "Low-Latency Screen Monitoring and live video stream analysis pipeline.",
+      "YOLOv8 Object Detection model fine-tuned for visual artifacts and forensic pattern extraction.",
+      "Modular OOP Architecture in Python mirroring Java backend service patterns for maintainability.",
+      "Published & Presented at National Level Conference 2026."
+    ],
+    "githubLink": "https://github.com/praveen161942/Media-Intelligence-for-Recognition-of-Real-and-Rendered-Media",
+    "demoLink": "https://github.com/praveen161942/Media-Intelligence-for-Recognition-of-Real-and-Rendered-Media"
+  },
+  "virtual-hci": {
+    "title": "Virtual Interaction System with Automation",
+    "category": "HCI & Computer Vision",
+    "subtitle": "Real-Time Event-Driven Gesture Controlled Human-Computer Interface",
+    "stack": ["Python", "OpenCV", "MediaPipe", "PyAutoGUI", "NumPy", "Event-Driven Architecture"],
+    "overview": "Published and presented at Dhanalakshmi Srinivasan College (2025). Engineered an event-driven virtual interaction system achieving 25–30 FPS real-time performance with ultra-low latency gesture recognition.",
+    "keyFeatures": [
+      "Real-time hand tracking and landmark mapping via MediaPipe & OpenCV.",
+      "Achieved 25–30 FPS with low latency event dispatching for seamless user interaction.",
+      "Automated OS-level virtual mouse clicks, dynamic scrolling, and desktop controls using PyAutoGUI.",
+      "Comprehensive testing and validation across varied lighting environments."
+    ],
+    "githubLink": "https://github.com/praveen161942/VIRTUAL-INTERACTION-SYSTEM-WITH-AUTOMATION-",
+    "demoLink": "https://github.com/praveen161942/VIRTUAL-INTERACTION-SYSTEM-WITH-AUTOMATION-"
+  },
+  "speech-office": {
+    "title": "Speech Recognition for MS Office Applications",
+    "category": "Desktop Integration & Automation",
+    "subtitle": "OS-Level API Integration for Voice-Controlled Desktop Productivity",
+    "stack": ["Python", "PyWin32", "SpeechRecognition", "OS-Level APIs", "Clean Service Layers"],
+    "overview": "Built an OS-level API integration system enabling hands-free voice control and dictation across Microsoft Office applications like Word and PowerPoint.",
+    "keyFeatures": [
+      "Integration with Windows COM interface via PyWin32 for direct Office automation.",
+      "Speech-to-text processing using speech recognition models.",
+      "Modular code structure analogous to Java service layers connecting external API contracts.",
+      "Robust exception handling and audio stream noise cancellation."
+    ],
+    "githubLink": "https://github.com/praveen161942/Speech-Recognition-For-MS-Office-Application",
+    "demoLink": "https://github.com/praveen161942/Speech-Recognition-For-MS-Office-Application"
+  }
+}
