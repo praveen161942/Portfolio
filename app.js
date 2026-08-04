@@ -156,7 +156,6 @@ function initParticleCanvas() {
             if (this.x < 0 || this.x > width) this.vx *= -1;
             if (this.y < 0 || this.y > height) this.vy *= -1;
 
-            // Mouse interaction
             if (mouse.x && mouse.y) {
                 let dx = mouse.x - this.x;
                 let dy = mouse.y - this.y;
@@ -502,12 +501,39 @@ function showToast(message) {
 }
 
 /* ==========================================================================
-   9. Form Handling
+   9. Contact Form Handling (Backend REST API + Mailto Client Fallback)
    ========================================================================== */
-function handleFormSubmit(event) {
+async function handleFormSubmit(event) {
     event.preventDefault();
     const name = document.getElementById('form-name').value;
-    showToast(`Thank you, ${name}! Your message has been received.`);
+    const email = document.getElementById('form-email').value;
+    const subject = document.getElementById('form-subject').value;
+    const message = document.getElementById('form-message').value;
+
+    const payload = { name, email, subject, message };
+
+    // Try posting to Spring Boot REST backend
+    try {
+        const response = await fetch('/api/v1/contact', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+        });
+
+        if (response.ok) {
+            showToast(`Thank you, ${name}! Your message has been received by Praveen's Java backend.`);
+            document.getElementById('contact-form').reset();
+            return;
+        }
+    } catch (err) {
+        console.warn("Spring Boot backend offline, falling back to mailto link:", err);
+    }
+
+    // Direct mailto fallback if backend is offline or site hosted statically
+    const mailtoUrl = `mailto:praveen161942@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent("Name: " + name + "\nEmail: " + email + "\n\nMessage:\n" + message)}`;
+    window.location.href = mailtoUrl;
+
+    showToast(`Opening email client for ${name}...`);
     document.getElementById('contact-form').reset();
 }
 
