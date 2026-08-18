@@ -1,6 +1,6 @@
 # Interactive Developer Portfolio - Praveen P
 
-A modern, high-performance, and visually stunning personal developer portfolio website for **Praveen P** (Full Stack Java Developer & AI/Computer Vision Researcher).
+A modern, high-performance, and visually stunning personal developer portfolio website for **Praveen P** (**Full Stack Developer & ML Engineer**).
 
 Built with Vanilla HTML5, CSS3 Glassmorphism design system, and modern JavaScript ES6+.
 
@@ -37,7 +37,7 @@ Portfolio/
 ## ⚡ Features & Interactivity
 
 1. **Interactive Background**: Custom HTML5 Canvas rendering glowing node networks that dynamically react to mouse cursor movements.
-2. **Typewriter Effect**: Cycling job roles (*Full Stack Java Systems*, *Spring Boot REST APIs*, *AI & Deep Learning Pipelines*, *Gesture-Controlled HCI Systems*).
+2. **Typewriter Effect**: Cycling job roles (*Full Stack Developer & ML Engineer*, *Spring Boot & REST API Specialist*, *AI, Deep Learning & Computer Vision*, *TensorFlow, PyTorch & YOLOv8 Engine*).
 3. **Dynamic Category Filtering**:
    - Filter projects by *Java & Spring Boot*, *AI & Vision*, or *Automation & Integration*.
    - Filter career timeline by *Industry Internships* or *Conference Presentations*.

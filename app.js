@@ -219,11 +219,11 @@ function initTypewriterEffect() {
     if (!target) return;
 
     const titles = [
-        "Full Stack Java Systems",
-        "Spring Boot REST APIs",
-        "AI & Deep Learning Pipelines",
-        "Gesture-Controlled HCI Systems",
-        "Clean OOP Architectures"
+        "Full Stack Developer & ML Engineer",
+        "Spring Boot & REST API Specialist",
+        "AI, Deep Learning & Computer Vision",
+        "TensorFlow, PyTorch & YOLOv8 Engine",
+        "Clean Architecture & SOLID Principles"
     ];
 
     let titleIndex = 0;
